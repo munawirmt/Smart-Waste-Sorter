@@ -1,0 +1,7 @@
+0 Plastic
+1 Paper
+2 Cardboard
+3 Glass
+4 Metal
+5 Trash
+6 Empty

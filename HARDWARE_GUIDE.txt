@@ -1,0 +1,25 @@
+=========================================================
+   AI SMART WASTE SORTER - HARDWARE INTEGRATION GUIDE
+=========================================================
+
+1. ആവശ്യമായ ഹാർഡ്‌വെയർ സാധനങ്ങൾ:
+   - Arduino Uno Board + USB Cable
+   - Servo Motor (MG995 അല്ലെങ്കിൽ SG90)
+   - Jumper Wires (Male-to-Male)
+
+2. വയറിംഗ് കണക്ഷൻ (Arduino Uno <-> Servo Motor):
+   - Servo Orange/Yellow Wire (Signal)  --->  Arduino Digital Pin 9
+   - Servo Red Wire (VCC / Power)       --->  Arduino 5V Pin
+   - Servo Brown/Black Wire (Ground)    --->  Arduino GND Pin
+
+   *(ശ്രദ്ധിക്കുക: വലിയ MG995 മോട്ടോർ ആണ് ഉപയോഗിക്കുന്നതെങ്കിൽ 
+     മോട്ടോറിന് പുറത്തുനിന്ന് ഒരു 5V ബാറ്ററി പവർ നൽകുന്നതാണ് നല്ലത്).*
+
+3. മെഷീൻ പ്രവർത്തിപ്പിക്കുന്ന വിധം (Steps for Hardware Team):
+   Step 1: മുകളിലെ കണക്ഷൻ നൽകിയ ശേഷം Arduino USB കേബിൾ ലാപ്ടോപ്പിൽ കുത്തുക.
+   Step 2: 'arduino_controller.ino' എന്ന ഫയൽ Arduino IDE വഴി ബോർഡിലേക്ക് Upload ചെയ്യുക.
+   Step 3: Device Manager തുറന്ന് Arduino-യുടെ COM Port ഏതാണെന്ന് നോക്കുക (ഉദാ: COM3, COM4).
+   Step 4: 'main.py' ഫയലിലെ 14-ാമത്തെ വരിയിലുള്ള 'COM3' മാറ്റി നിങ്ങളുടെ പോർട്ട് നമ്പർ നൽകുക.
+   Step 5: ടെർമിനലിൽ 'pip install pyserial' ഇൻസ്റ്റാൾ ചെയ്യുക.
+   Step 6: 'python main.py' റൺ ചെയ്ത് Option 2 (Webcam) തിരഞ്ഞെടുക്കുക.
+=========================================================
