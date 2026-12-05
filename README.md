@@ -2,6 +2,7 @@
 
 An intelligent, automated waste classification and sorting system built using **Python, TensorFlow/Keras, OpenCV, and Arduino**. The AI model identifies waste categories (**Plastic, Paper, Biowaste, and Empty**) in real-time and sends serial commands to an Arduino-controlled servo motor to sort the waste into respective bins.
 
+[![Streamlit App](https://streamlit.io)](https://smart-waste-sorter-sxmawagqcpch96kvycznwg.streamlit.app/)
 ---
 
 ## Key Features
